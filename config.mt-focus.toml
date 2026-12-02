@@ -1,0 +1,15 @@
+# Start: cargo run --release --locked -- --config config.mt-focus.toml
+# Explicit integration subset; no changes to the generic default profile.
+mt_focus_6000 = true
+
+[server]
+tcp_port = 4545
+http_port = 8081
+bind_address = "127.0.0.1"
+
+[device]
+controller_name = "MT Focus 6000 Simulator"
+supplier_code = "ACT"
+
+[database]
+path = "simulator-mt-focus.db"
